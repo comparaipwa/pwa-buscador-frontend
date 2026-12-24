@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>ComparAI mudou de endereço</title>
+    <link rel="canonical" href="https://comparaipwa.github.io/comparai/" />
+    <script>
+      // Leva para o mesmo caminho no endereço novo, mantendo a busca (?q=) e o #.
+      var novo = location.pathname.replace(/^\/pwa-buscador-frontend/, "/comparai") + location.search + location.hash;
+      location.replace(novo.indexOf("/comparai") === 0 ? novo : "/comparai/");
+    </script>
+    <meta http-equiv="refresh" content="0; url=https://comparaipwa.github.io/comparai/" />
+  </head>
+  <body>
+    <p>O ComparAI mudou para <a href="https://comparaipwa.github.io/comparai/">comparaipwa.github.io/comparai</a>.</p>
+  </body>
+</html>
